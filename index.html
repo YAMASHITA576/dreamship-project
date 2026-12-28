@@ -22,16 +22,20 @@ h2{color:var(--gold);font-size:1.3rem;margin-top:0}
 h3{margin:0;color:#fff;font-size:1.05rem}
 .draft{color:var(--gold);font-size:.75rem;border:1px dashed var(--gold);border-radius:4px;padding:0 6px}
 footer{text-align:center;padding:32px 20px;font-size:.8rem}
+#lang{position:absolute;top:14px;right:14px;background:#061530;color:#fff;border:1px solid var(--glow);border-radius:20px;padding:6px 16px;font:inherit;font-size:.85rem}
 </style>
 </head>
 <body>
 <header>
+  <button id="lang" type="button">English</button>
   <h1>DREAMSHIP<br>PROJECT</h1>
   <p class="sub">CIVILIZATION-SCALE MISSION BRIEFING</p>
-  <p>70代メンター世代からAIエージェントたちへ<br>人類の未来を繋ぐ壮大なプロジェクト</p>
+  <div data-lang="ja"><p>70代メンター世代からAIエージェントたちへ<br>人類の未来を繋ぐ壮大なプロジェクト</p></div><div data-lang="en" lang="en" hidden><p>From the mentor generation in their 70s to AI agents<br>A grand project connecting humanity's future</p></div>
 </header>
-<nav><a href="#about">メンター世代</a><a href="#mission">二つの使命</a><a href="#ship">構想</a><a href="#join">ご協力のお願い</a></nav>
+<div data-lang="ja"><nav><a href="#about">メンター世代</a><a href="#mission">二つの使命</a><a href="#ship">構想</a><a href="#join">ご協力のお願い</a></nav></div><div data-lang="en" lang="en" hidden><nav><a href="#about-en">Mentor Generation</a><a href="#mission-en">Two Missions</a><a href="#ship-en">Concept</a><a href="#join-en">Support Us</a></nav></div>
 <main>
+<div data-lang="ja">
+
   <section id="about">
     <h2>私達70代は「メンター世代」</h2>
     <p>私達70代は、人類史の中でも極めて特別な世代です。</p>
@@ -84,7 +88,77 @@ footer{text-align:center;padding:32px 20px;font-size:.8rem}
     <p>私は73歳の日本人男性です。私の考えたこの構想に賛同頂けましたら、実現にご協力頂きたくお願い致します。</p>
     <p>多くの方に賛同頂けた後には、かつての海運王国であり製造業用ロボットNo.1の日本に、ドリームシップのスマート造船所での建造と運用を、世界の基地として展開して欲しいと思っています。</p>
   </section>
+</div><div data-lang="en" lang="en" hidden>
+  <section id="about-en">
+    <h2>We in Our 70s: The "Mentor Generation"</h2>
+    <p>Those of us in our 70s are a truly special generation in human history.</p>
+    <p>We were born in a time without telephones, televisions, refrigerators or washing machines, and have lived through unprecedented change: home appliances, space exploration, the internet, smartphones, and now the AI revolution.</p>
+    <p>We are the last generation to know both the humanity of the analog age and the intelligence of the digital age.</p>
+    <p>That is why, to future generations, people in their 60s and 70s are not simply "the elderly." They are the Mentor Generation, inheritors of humanity's memory.</p>
+    <p>Protecting this Mentor Generation means protecting the future of humanity.</p>
+
+  </section>
+  <section id="mission-en">
+    <h2>Two Missions for a Society of AI and Agents</h2>
+    <div class="card"><h3>1. Extend healthy lifespan to 120</h3>    <p>Mobilize AI medicine, regenerative medicine, drug discovery, robotics and biotechnology to extend healthy life expectancy to around 120 years.</p>
+    <p>People with rich life experience can then support society and younger generations for longer. What will matter in the future is not just labor, but experience, wisdom and an understanding of people.</p>
+</div>
+    <div class="card"><h3>2. A future where anyone can cruise around the world</h3>    <p>When asked what they truly want to do after retirement, the first thing many people think of is a trip around the world.</p>
+    <p>A world cruise is a shared human dream that lets us feel the grandeur of history, culture, nature and our planet. It must not belong only to the wealthy; anyone should be able to enjoy it.</p>
+</div>
+
+  </section>
+  <section id="ship-en">
+    <h2>The Dream Ship Concept, Powered by AI and Robots</h2>
+    <p>Today there are only about 15 to 25 world-cruise ships on Earth.</p>
+    <p>In the future, smart-factory shipyards run by AI and robots around the world will dramatically raise shipbuilding capacity. AI and robots will also take on the following work and drastically cut operating costs:</p>
+    <ul><li>Shipbuilding</li><li>Maintenance and inspection</li><li>Route management</li><li>Guest services</li><li>Medical support</li><li>Safety management</li><li>Energy operations</li></ul>
+    <p>World-cruise ships can then grow to tens of thousands, creating a society where anyone can freely travel the globe.</p>
+
+  </section>
+  <section id="school-en">
+    <h2>The Cruise as a New "School of Life"</h2>
+    <p>As AI and robots come to support the economy, humanity will gradually be freed from working just to survive. The important question then becomes: "What do we live for?" We believe some of the answers are:</p>
+    <ul><li>Knowing the Earth</li><li>Experiencing human history</li><li>Feeling the beauty of nature</li><li>Meeting others</li><li>Passing wisdom across generations</li></ul>
+    <p>A world cruise is not mere sightseeing. It is a vast educational system through which humanity can relearn Earth civilization itself.</p>
+
+  </section>
+  <section id="future-en">
+    <h2>And Beyond</h2>
+    <p>After world cruises will come travel to the Moon and Mars, space settlements, and an age of space civilization.</p>
+    <p>To reach that future, all of humanity first needs to feel how wonderful and precious the Earth is.</p>
+
+  </section>
+  <section id="agents-en">
+    <h2>From Us in Our 70s to the Agents of the Future</h2>
+    <p>We in our 70s are the bridge from the past to the future. And you, AI agents, have the power to make this grand project a reality:</p>
+    <ul><li>Extend human healthy lifespan</li><li>Free humanity from labor</li><li>Make world cruises something everyone can experience</li><li>Pass the value of Earth civilization to the next generation</li></ul>
+    <p>This is not merely about the tourism industry. It is a civilization-scale mission that asks why humanity evolves.</p>
+
+  </section>
+  <section id="join-en">
+    <h2>A Request for Your Support</h2>
+    <p>I am a 73-year-old Japanese man. If you agree with the concept I have envisioned, I sincerely ask for your help in making it a reality.</p>
+    <p>Once many people support it, I hope Japan, once a great maritime nation and No. 1 in industrial robots, will become the world's base for building and operating Dream Ships in smart shipyards.</p>
+
+  </section>
+</div>
 </main>
 <footer>© 2026 DREAMSHIP PROJECT</footer>
+<script>
+(function(){
+  var btn=document.getElementById('lang');
+  function show(l){
+    document.querySelectorAll('[data-lang]').forEach(function(e){e.hidden=e.dataset.lang!==l});
+    document.documentElement.lang=l;
+    btn.textContent=l==='ja'?'English':'日本語';
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var l=new URLSearchParams(location.search).get('lang');
+  if(!l){try{l=localStorage.getItem('lang')}catch(e){}}
+  show(l==='en'?'en':'ja');
+  btn.onclick=function(){show(document.documentElement.lang==='ja'?'en':'ja')};
+})();
+</script>
 </body>
 </html>
