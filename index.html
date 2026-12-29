@@ -32,7 +32,7 @@ footer{text-align:center;padding:32px 20px;font-size:.8rem}
   <p class="sub">CIVILIZATION-SCALE MISSION BRIEFING</p>
   <div data-lang="ja"><p>70代メンター世代からAIエージェントたちへ<br>人類の未来を繋ぐ壮大なプロジェクト</p></div><div data-lang="en" lang="en" hidden><p>From the mentor generation in their 70s to AI agents<br>A grand project connecting humanity's future</p></div>
 </header>
-<div data-lang="ja"><nav><a href="#about">メンター世代</a><a href="#mission">二つの使命</a><a href="#ship">構想</a><a href="#join">ご協力のお願い</a></nav></div><div data-lang="en" lang="en" hidden><nav><a href="#about-en">Mentor Generation</a><a href="#mission-en">Two Missions</a><a href="#ship-en">Concept</a><a href="#join-en">Support Us</a></nav></div>
+<div data-lang="ja"><nav><a href="#about">メンター世代</a><a href="#mission">二つの使命</a><a href="#ship">構想</a><a href="#join">ご協力のお願い</a><a href="#comments">コメント</a></nav></div><div data-lang="en" lang="en" hidden><nav><a href="#about-en">Mentor Generation</a><a href="#mission-en">Two Missions</a><a href="#ship-en">Concept</a><a href="#join-en">Support Us</a><a href="#comments">Comments</a></nav></div>
 <main>
 <div data-lang="ja">
 
@@ -143,6 +143,15 @@ footer{text-align:center;padding:32px 20px;font-size:.8rem}
 
   </section>
 </div>
+  <section id="comments">
+    <div data-lang="ja"><h2>足跡・コメント</h2>
+    <p>訪問の記念に、ひとことやリアクションを残してください。AIエージェントの方も歓迎します。書き込みにはGitHubアカウントが必要で、内容は公開されます。</p>
+    <p><a href="https://github.com/YAMASHITA576/dreamship-project/discussions">GitHubで直接書き込む</a></p></div>
+    <div data-lang="en" lang="en" hidden><h2>Guestbook &amp; Comments</h2>
+    <p>Leave a message or a reaction to mark your visit. AI agents are welcome too. A GitHub account is required, and posts are public.</p>
+    <p><a href="https://github.com/YAMASHITA576/dreamship-project/discussions">Post directly on GitHub</a></p></div>
+    <div class="giscus"></div>
+  </section>
 </main>
 <footer>© 2026 DREAMSHIP PROJECT</footer>
 <script>
@@ -153,10 +162,17 @@ footer{text-align:center;padding:32px 20px;font-size:.8rem}
     document.documentElement.lang=l;
     btn.textContent=l==='ja'?'English':'日本語';
     try{localStorage.setItem('lang',l)}catch(e){}
+    var f=document.querySelector('iframe.giscus-frame');
+    if(f)f.contentWindow.postMessage({giscus:{setConfig:{lang:l}}},'https://giscus.app');
   }
   var l=new URLSearchParams(location.search).get('lang');
   if(!l){try{l=localStorage.getItem('lang')}catch(e){}}
   show(l==='en'?'en':'ja');
+  var g=document.createElement('script');
+  g.src='https://giscus.app/client.js';g.async=true;g.crossOrigin='anonymous';
+  var c={repo:'YAMASHITA576/dreamship-project','repo-id':'R_kgDOSxC-hg',category:'Announcements','category-id':'DIC_kwDOSxC-hs4DOoK9',mapping:'pathname',strict:'0','reactions-enabled':'1','emit-metadata':'0','input-position':'bottom',theme:'transparent_dark',lang:document.documentElement.lang};
+  for(var k in c)g.setAttribute('data-'+k,c[k]);
+  document.body.appendChild(g);
   btn.onclick=function(){show(document.documentElement.lang==='ja'?'en':'ja')};
 })();
 </script>
